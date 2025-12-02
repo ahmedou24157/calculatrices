@@ -1,0 +1,90 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+background-color: rgba(240, 248, 255, 0.747);
+}
+.container{
+    display:flex;
+    flex-direction:column;
+    background-color:rgb(53, 106, 160) ;
+    border-radius: 20px;
+    padding:30px;
+    gap:8px;
+    width:350px;
+    height: 350px;
+
+}
+.container div{
+    width:100%;
+    height: 50px;
+}
+.headr{
+    width: 87%;
+  
+       display: flex;
+       justify-content: center;
+       align-items: center;
+}
+.headr input{
+    width: 87%;
+    height: 45px;
+    border-radius: 10px;
+    border:none;
+    outline: none;
+    padding: 2px;
+    color:white;
+    padding: 0 12px;
+    font-size: 20px;
+    background:rgba(0, 0, 0, 0.742);
+    
+
+}
+button:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    border:none;
+}
+button{
+transition: 0.3s ease;
+border:none;
+    color:black;
+    font-size: 22px;
+    padding: 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    height: 50px;
+    width: 50px;
+
+}
+.menu{
+    width:87%;
+    display: flex;
+    
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+ 
+}
+.menu div{
+    width:95%;
+    flex-grow: 1px;
+    display: flex;
+    align-items: center;
+    gap:4px;
+    justify-content: space-around;
+     /* outline: 1px solid red; */
+    background-color:rgb(53, 106, 160) ;
+}
+.menu div button{
+    flex-grow: 1px;
+}
